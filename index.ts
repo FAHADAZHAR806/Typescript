@@ -32,3 +32,34 @@ let obj1: { name: string; age?: number } = {
   // age: 25,
 };
 console.log(obj1);
+
+// type alias
+type Caryear = number;
+type Carname = string;
+type Carmodel = number;
+type Carstock = boolean;
+
+type Car = {
+  name: Carname;
+  year: Caryear;
+  mode: Carmodel;
+  isStock: Carstock;
+};
+const Cardetail: Car = {
+  name: "toyotta",
+  year: 2022,
+  mode: 2022,
+  isStock: false,
+};
+console.log(Cardetail);
+interface Animal {
+  name: string;
+}
+interface Animal {
+  age: number;
+}
+const Dog: Animal = {
+  name: "JONI",
+  age: 25,
+};
+console.log(Dog);
